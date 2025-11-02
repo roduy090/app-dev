@@ -22,5 +22,5 @@ My first repository.
 - School Life  
 
 ## Link
-[Watch Weak Hero Class](https://www.viki.com/tv/39223c-weak-hero-class-1)
+[[Watch Weak Hero Class](https://www.viki.com/tv/39223c-weak-hero-class-1)](https://kisskh.co/Drama/Weak-Hero-Class-1?id=6508&q=true)
 
